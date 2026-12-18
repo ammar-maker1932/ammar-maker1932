@@ -1,74 +1,85 @@
- <div align="center">
+<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:101828,50:123C46,100:18A999&text=Muhammad%20Ammar%20Rauf&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=UI%2FUX%20Designer%20%7C%20Flutter%20Developer%20%7C%20Creative%20Thinker&descAlignY=58&descSize=15&animation=fadeIn" width="100%" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:080B16,35:172554,70:0F766E,100:22C55E&text=AMMAR%20RAUF&fontSize=54&fontColor=FFFFFF&fontAlignY=38&desc=DESIGN%20%7C%20CODE%20%7C%20CREATE&descSize=16&descAlignY=59&animation=twinkling" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2500&pause=800&color=18A999&center=true&vCenter=true&width=650&lines=Designing+Experiences+That+Matter;Turning+Ideas+Into+Digital+Products;UI%2FUX+Designer+%7C+Flutter+Developer;Always+Learning.+Always+Creating." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2600&pause=700&color=5EEAD4&center=true&vCenter=true&width=720&lines=Hey%2C+I'm+Muhammad+Ammar+Rauf;UI%2FUX+%26+Product+Design+Enthusiast;Turning+Ideas+Into+Clear+Digital+Experiences;Exploring+Flutter+%26+Mobile+Development;Always+Learning.+Always+Building." alt="Animated introduction" />
 
 <br/>
 
-<a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="YOUR_BEHANCE_URL"><img src="https://img.shields.io/badge/Behance-Portfolio-1769FF?style=for-the-badge&logo=behance&logoColor=white" /></a>
-<a href="YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-Visit-18A999?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-<a href="mailto:ammar193200@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://github.com/ammar-maker1932"><img src="https://img.shields.io/badge/GitHub-ammar--maker1932-111827?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="mailto:ammar193200@gmail.com"><img src="https://img.shields.io/badge/Email-Let's%20connect-0F766E?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://www.instagram.com/marartworks_/"><img src="https://img.shields.io/badge/Design%20Portfolio-marartworks__-C13584?style=for-the-badge&logo=instagram&logoColor=white" /></a>
 
 <br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=flat-square&color=18A999&label=PROFILE+VIEWS" />
+<img src="https://komarev.com/ghpvc/?username=ammar-maker1932&style=for-the-badge&color=0F766E&label=PROFILE+VIEWS" alt="Profile views" />
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 01 / A little about me
 
-Hi! I'm **Muhammad Ammar Rauf**, a Computer Science student and UI/UX Designer from Pakistan.
+I'm **Muhammad Ammar Rauf**, a Computer Science student from Pakistan with a passion for thoughtful interface design and creative digital experiences.
 
-I enjoy combining creativity with technology to build digital experiences that are visually appealing, practical, and easy to use.
+I enjoy working where **design meets technology** — understanding how people use products, shaping simple interfaces, and exploring how those ideas can become real applications.
 
-My journey revolves around understanding user needs, designing intuitive interfaces, and gradually bringing those designs to life through development.
+- UI/UX, product design, and visual communication
+- Learning Flutter and mobile app development
+- Curious about AI-powered products and useful technology
+- Freelance graphic design, including YouTube thumbnails
 
-- 🎨 Focused on UI/UX and Product Design.
-- 📱 Exploring Flutter and Android App Development.
-- 💡 Interested in AI-powered applications and digital products.
-- 🖥️ Experienced in graphic design and visual communication.
-- 🚀 Always exploring new tools, ideas, and technologies.
-
-**My goal:** Create digital products that don't just look good but solve real problems.
+> **My design philosophy:** Make it clear. Make it useful. Make it memorable.
 
 ---
 
-## 💼 Experience
+## 02 / What I work with
+
+<div align="center">
+
+**DESIGN & CREATIVE**
+
+<img src="https://skillicons.dev/icons?i=figma,ps,ai&theme=dark" alt="Design tools" />
+
+<br/><br/>
+
+**DEVELOPMENT & TOOLS**
+
+<img src="https://skillicons.dev/icons?i=flutter,dart,python,firebase,androidstudio,vscode,git,github&theme=dark" alt="Development tools" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/UI%2FUX-Design-0F766E?style=flat-square" />
+<img src="https://img.shields.io/badge/Wireframing-Prototyping-0F766E?style=flat-square" />
+<img src="https://img.shields.io/badge/Visual%20Design-Creative-0F766E?style=flat-square" />
+
+</div>
+
+---
+
+## 03 / Experience
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### UI/UX Designer Intern
-
+### UI/UX Design Intern
 **Tezway**
 
-`2025 · 2 Months`
-
-- Redesigned an existing application.
-- Conducted user research.
-- Created wireframes and interactive prototypes.
-- Worked on website frontend design.
-- Improved interfaces through team feedback.
+- Worked on an existing application redesign.
+- Explored user research, wireframes, and prototypes.
+- Contributed to website interface design.
+- Refined layouts through feedback.
 
 </td>
 <td width="50%" valign="top">
 
-### UI/UX Designer Intern
-
+### UI/UX Design Intern
 **Mechaline**
 
-`2025 · 2 Months`
-
-- Redesigned mobile application layouts.
-- Conducted user research sessions.
+- Worked on mobile application interface redesign.
 - Created wireframes and mockups.
-- Improved navigation and user flows.
-- Presented design improvements.
+- Explored user flows and navigation improvements.
+- Presented design ideas and iterations.
 
 </td>
 </tr>
@@ -76,105 +87,54 @@ My journey revolves around understanding user needs, designing intuitive interfa
 
 ### Freelance Graphic Designer
 
-**Independent · Remote**
-
-`2022 — Present`
-
-Creating YouTube thumbnails, logos, and visual branding for digital content creators.
+Creating digital visuals, YouTube thumbnails, and content-focused designs with an emphasis on hierarchy, composition, and clarity.
 
 ---
 
-## 🛠️ Skills & Technologies
-
-<div align="center">
-
-### Design
-
-<img src="https://skillicons.dev/icons?i=figma,ps,ai,canva" />
-
-<br/><br/>
-
-### Development
-
-<img src="https://skillicons.dev/icons?i=flutter,dart,python,firebase,androidstudio,vscode,git,github" />
-
-<br/><br/>
-
-### Technical Knowledge
-
-<img src="https://img.shields.io/badge/OOP-Object%20Oriented%20Programming-18A999?style=flat-square" />
-<img src="https://img.shields.io/badge/DSA-Data%20Structures-18A999?style=flat-square" />
-<img src="https://img.shields.io/badge/SQL-Database%20Design-18A999?style=flat-square" />
-<img src="https://img.shields.io/badge/AI%2FML-Basics-18A999?style=flat-square" />
-
-</div>
-
----
-
-## 🚀 Featured Projects
+## 04 / Selected projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### ✈️ Safarivo
+### Safarivo
+**Travel platform**
 
-**AI-Powered Travel Platform**
+A travel-focused project exploring destination discovery, trip planning, and AI-assisted travel experiences.
 
-A travel booking platform designed to help users discover destinations, compare tour packages, plan trips, and receive AI-powered travel assistance.
-
-**Tech Stack:**
-
-`Flutter` `Dart` `Python` `Flask` `Firebase` `Machine Learning`
-
-<a href="YOUR_SAFARIVO_REPO_URL">View Project →</a>
+<a href="https://github.com/ammar-maker1932/safarivo"><b>Explore repository ↗</b></a>
 
 </td>
 <td width="50%" valign="top">
 
-### 🎨 Clothing Brand UI/UX
+### Flutter Catalog
+**Flutter learning project**
 
-**E-commerce Experience**
+A space for exploring Flutter app development and building familiarity with the framework.
 
-A UI/UX design project focused on creating a modern shopping experience with clean layouts, intuitive navigation, and visual consistency.
-
-**Tools:**
-
-`Figma` `Wireframing` `Prototyping` `UI Design`
-
-<a href="YOUR_CLOTHING_BEHANCE_URL">View Design →</a>
+<a href="https://github.com/ammar-maker1932/flutter_catalog"><b>Explore repository ↗</b></a>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 📱 Mobile App Design
+### Operating System Commands
+**Academic project**
 
-**Mobile User Experience**
+A repository focused on practicing and documenting operating system commands.
 
-Mobile interface design focused on intuitive navigation, user-friendly layouts, and clear interaction flows.
-
-**Tools:**
-
-`Figma` `UI Design` `UX Research`
-
-<a href="YOUR_MOBILE_BEHANCE_URL">View Design →</a>
+<a href="https://github.com/ammar-maker1932/Operating-System-Commands"><b>Explore repository ↗</b></a>
 
 </td>
 <td width="50%" valign="top">
 
-### 🖼️ marartworks
+### marartworks
+**Graphic design**
 
-**Creative Graphic Design**
+A collection of visual design work, including YouTube thumbnail concepts and creative compositions.
 
-YouTube thumbnails and visual designs created with a focus on visual hierarchy, composition, and audience engagement.
-
-**Tools:**
-
-`Photoshop` `Photopea` `Graphic Design`
-
-<a href="YOUR_FRAMER_URL">View Portfolio →</a>
+<a href="https://www.instagram.com/marartworks_/"><b>View design work ↗</b></a>
 
 </td>
 </tr>
@@ -182,85 +142,54 @@ YouTube thumbnails and visual designs created with a focus on visual hierarchy, 
 
 ---
 
-## 📊 GitHub Analytics
+## 05 / GitHub in motion
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&bg_color=0D1117&title_color=18A999&icon_color=18A999&text_color=FFFFFF&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&bg_color=0D1117&title_color=18A999&text_color=FFFFFF" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=ammar-maker1932&show_icons=true&hide_border=true&bg_color=0B1220&title_color=5EEAD4&icon_color=5EEAD4&text_color=E5E7EB&rank_icon=github" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ammar-maker1932&layout=compact&hide_border=true&bg_color=0B1220&title_color=5EEAD4&text_color=E5E7EB" alt="Most used languages" />
 
 <br/><br/>
 
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&hide_border=true&background=0D1117&ring=18A999&fire=18A999&currStreakLabel=18A999&sideLabels=FFFFFF&dates=AAAAAA" />
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=0D1117&color=FFFFFF&line=18A999&point=FFFFFF&area=true&area_color=18A999&hide_border=true&custom_title=My%20Contribution%20Activity" />
-
-</div>
-
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
-
-</div>
-
----
-
-## 🎓 Education
-
-| Qualification | Institution | Duration |
-|:---|:---|:---|
-| BS Computer Science | KICSIT, Kahuta | 2024 – Present |
-| Intermediate (ICS) | KRL Model College | 2022 – 2024 |
-| Matriculation | KRL Model College | 2019 – 2022 |
-
----
-
-## 🌱 Currently Exploring
-
-- Advanced UI/UX and Product Design
-- Flutter & Android Development
-- AI-powered Mobile Applications
-- Better User Experiences and Design Systems
-
----
-
-## 🤝 Let's Connect
-
-<div align="center">
-
-### Have an idea? Let's build something meaningful.
-
-I'm always interested in connecting with designers, developers, and creative people.
-
-<br/>
-
-<a href="mailto:ammar193200@gmail.com">
-<img src="https://img.shields.io/badge/Let's%20Talk-Email%20Me-18A999?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+<img width="78%" src="https://streak-stats.demolab.com?user=ammar-maker1932&hide_border=true&background=0B1220&ring=5EEAD4&fire=5EEAD4&currStreakLabel=5EEAD4&sideLabels=E5E7EB&dates=9CA3AF&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak" />
 
 <br/><br/>
 
-**UI/UX Design · Mobile Development · Creative Technology**
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ammar-maker1932&bg_color=0B1220&color=E5E7EB&line=5EEAD4&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Timeline" alt="Contribution activity graph" />
 
-📍 Rawalpindi, Pakistan
+</div>
+
+---
+
+## 06 / Currently exploring
+
+- Building stronger UI/UX and product design foundations
+- Developing mobile apps with Flutter and Dart
+- Learning how AI can make digital products more useful
+- Improving design systems, interaction patterns, and visual storytelling
+
+---
+
+## 07 / A bit beyond the screen
+
+<div align="center">
+
+| EDUCATION | BASED IN |
+|:---:|:---:|
+| BS Computer Science | Pakistan |
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:18A999,100:101828&height=100&section=footer" width="100%" />
+### Have a project or an interesting idea?
 
-**Thanks for visiting my GitHub profile!**
+I'm open to connecting with people who care about thoughtful design and useful technology.
+
+<a href="mailto:ammar193200@gmail.com"><img src="https://img.shields.io/badge/START%20A%20CONVERSATION-0F766E?style=for-the-badge&logo=minutemailer&logoColor=white" /></a>
+
+<br/><br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:22C55E,50:0F766E,100:080B16&section=footer" />
+
+<sub>Designed with curiosity · Built with consistency · Updated as I grow</sub>
 
 </div>
