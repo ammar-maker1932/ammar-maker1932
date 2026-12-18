@@ -155,7 +155,7 @@ A collection of visual design work, including YouTube thumbnail concepts and cre
 
 <br/><br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ammar-maker1932&bg_color=0B1220&color=E5E7EB&line=5EEAD4&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Timeline" alt="Contribution activity graph" />
+<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ammar-maker1932&bg_color=0B1220&color=E5E7EB&line=5EEAD4&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Timeline" alt="Contribution activity graph" />
 
 </div>
 
